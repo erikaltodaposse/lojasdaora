@@ -1,0 +1,20 @@
+============================================================
+RELATÓRIO DE TESTES DO PDV
+============================================================
+
+[13:54:43] [INFO] === INICIANDO TESTES DO PDV ===
+[13:54:43] [INFO] Acessando página de login...
+[13:54:52] [ERROR] Timeout ao tentar fazer login
+[13:54:52] [INFO] === TESTES CONCLUÍDOS ===
+[13:54:52] [INFO] ⚠ ALGUNS TESTES FALHARAM
+
+RESUMO:
+- Total de testes: 0
+- Testes passados: 0
+- Testes falhados: 1
+- Erros: 1
+
+ERROS ENCONTRADOS:
+- Timeout ao tentar fazer login
+
+============================================================
